@@ -1,13 +1,24 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    // async rewrites() {
-    //     return [
-    //       {
-    //         source: '/apps/diplom',
-    //         destination: 'https://nminhson-diplom.up.railway.app/' // Proxy to Backend
-    //       }
-    //     ]
-    //   }
+    images: {
+        remotePatterns: [
+            {
+                protocol: "https",
+                hostname: "**",
+            },
+        ],
+    },
+    experimental: {
+        forceSwcTransforms: true,
+    },
+    reactStrictMode: false,
+    // swcMinify: true,
+    // basePath: process.env.NODE_ENV === 'production' ? process.env.NEXT_PUBLIC_BASEPATH : "/",
+    webpack: (config) => {
+        config.externals = [...config.externals, "bcrypt"];
+        config.resolve.fallback = {fs: false};
+        return config;
+    },
 };
 
 export default nextConfig;

@@ -1,28 +1,59 @@
-import NavBar from "./components/NavBar";
-import BasicInfo from "./components/BasicInfo";
-import Projects from "./components/Projects";
-import Playgrounds from "./components/Playgrounds";
-import Contact from "./components/Contact";
-import Computer from "./components/ThreeJS/computer/index";
-import Stars from "./components/ThreeJS/star";
+"use client";
+import React, {useState, useEffect} from "react";
+import {FaChevronUp} from "react-icons/fa6";
+
+import NavBar from "../components/navbar";
+import BasicInfo from "@/components/basic-info";
+import Projects from "@/components/projects";
+import Skills from "@/components/skills";
+import Playgrounds from "@/components/playgrounds";
+import TimeLine from "@/components/timeline";
+import FooterOne from "@/components/footer";
+import Services from "@/components/services";
+import Contact from "@/components/contact";
 
 export default function Home() {
-  return (
-    <main
-      // className="flex min-h-screen flex-col items-center justify-between p-24"
-      className="block bg-slate-900 text-teal-200"
-    >
-      <Computer />
-      {/* <Stars /> */}
-      <div className="pt-[100vh]">
-        <NavBar />
-        <div className="mx-10">
-          <BasicInfo />
-          <Projects />
-          <Playgrounds />
-          <Contact />
+    const [showGoTop, setshowGoTop] = useState(false);
+
+    const handleShowScrollButton = () => {
+        const position = window.pageYOffset;
+
+        if (position > 50) {
+            return setshowGoTop(true);
+        } else if (position < 50) {
+            return setshowGoTop(false);
+        }
+    };
+    useEffect(() => {
+        window.addEventListener("scroll", handleShowScrollButton);
+    });
+
+    return (
+        <div>
+            <NavBar/>
+            <div className="mx-10 ">
+                <BasicInfo/>
+                <Skills/>
+                <Projects/>
+                <Playgrounds/>
+                <TimeLine/>
+                <FooterOne/>
+                {/*<Services/>*/}
+                {/*<Contact/>*/}
+            </div>
+            {showGoTop && (
+                <button
+                    onClick={() => {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: "smooth",
+                        });
+                    }}
+                    className="fixed bottom-12 right-5 bg-slate-300 dark:bg-slate-600 p-3 rounded-full"
+                >
+                    <FaChevronUp/>
+                </button>
+            )}
         </div>
-      </div>
-    </main>
-  );
+    );
 }
