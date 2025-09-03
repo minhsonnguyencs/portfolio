@@ -4,10 +4,10 @@ import React, {useState} from "react";
 import {zodResolver} from "@hookform/resolvers/zod";
 import {useForm} from "react-hook-form";
 import {z} from "zod";
-import {Input} from "@/components/shadcn/ui/input";
-import {Button} from "@/components/shadcn/ui/button";
-import {Textarea} from "@/components/shadcn/ui/textarea";
-import {Checkbox} from "@/components/shadcn/ui/checkbox";
+import {Input} from "@/components/ui/input";
+import {Button} from "@/components/ui/button";
+import {Textarea} from "@/components/ui/textarea";
+import {Checkbox} from "@/components/ui/checkbox";
 import PhoneInput from "react-phone-input-2";
 import "react-phone-input-2/lib/style.css";
 import {
@@ -17,7 +17,7 @@ import {
     FormItem,
     FormLabel,
     FormMessage,
-} from "@/components/shadcn/ui/form";
+} from "@/components/ui/form";
 
 
 // const formSchema = z.object({

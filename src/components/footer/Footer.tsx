@@ -1,5 +1,6 @@
-import {Hexagon, Github, Twitter} from "lucide-react"
-import {Footer} from "@/components/shadcn/ui/footer"
+import {Hexagon} from "lucide-react"
+import {Footer} from "@/components/ui/footer"
+import {LuLinkedin, LuGithub} from "react-icons/lu";
 
 export default function FooterOne() {
     return (
@@ -9,19 +10,19 @@ export default function FooterOne() {
                 brandName="Son Nguyen"
                 socialLinks={[
                     {
-                        icon: <Twitter className="h-5 w-5"/>,
-                        href: "https://twitter.com",
+                        icon: <LuLinkedin className="h-5 w-5"/>,
+                        href: "https://www.linkedin.com/in/minhsonnguyencs",
                         label: "Twitter",
                     },
                     {
-                        icon: <Github className="h-5 w-5"/>,
-                        href: "https://github.com",
+                        icon: <LuGithub className="h-5 w-5"/>,
+                        href: "https://github.com/minhsonnguyencs",
                         label: "GitHub",
                     },
                 ]}
                 mainLinks={[
-                    {href: "/products", label: "Products"},
-                    {href: "/about", label: "About"},
+                    // {href: "/services", label: "Services"},
+                    {href: "/#basic-info", label: "About"},
                     {href: "/blog", label: "Blog"},
                     {href: "/contact", label: "Contact"},
                 ]}

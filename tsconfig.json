@@ -25,6 +25,9 @@
       "@/components/*": [
         "./src/components/*"
       ],
+      "@/features/*": [
+        "./src/features/*"
+      ],
       "@/providers/*": [
         "./src/providers/*"
       ],
@@ -42,6 +45,12 @@
       ],
       "@/types/*": [
         "./src/utils/types/*"
+      ],
+      "@/lib/*": [
+        "./src/lib/*"
+      ],
+      "@/actions/*": [
+        "./src/actions/*"
       ]
     }
   },

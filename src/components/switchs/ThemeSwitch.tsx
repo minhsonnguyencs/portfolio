@@ -3,8 +3,8 @@ import {useState, useEffect} from "react";
 import {useTheme} from "next-themes";
 import {MoonIcon, SunIcon} from "lucide-react";
 
-import {Button} from "@/components/shadcn/ui/button";
-import {SparklesCore} from "@/components/shadcn/ui/sparkles";
+import {Button} from "@/components/ui/button";
+import {SparklesCore} from "@/components/ui/sparkles";
 
 export default function Component() {
     const {theme, setTheme} = useTheme();

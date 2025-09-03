@@ -1,3 +1,9 @@
-import Skills from "./skills";
+import CarouselSkills from "./CarouselSkills";
+import SkillsWeb from "./SkillsWeb";
+import SkillsData from './SkillsData';
 
-export default Skills;
+export {
+    CarouselSkills as default,
+    SkillsWeb,
+    SkillsData
+}

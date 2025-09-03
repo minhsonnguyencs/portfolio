@@ -2,7 +2,7 @@ import type {Metadata, Viewport} from "next";
 import {Inter} from "next/font/google";
 import "./globals.css";
 import {ThemeProvider} from "@/providers/theme.provider";
-import {cn} from "@/components/shadcn/lib/utils"
+import {cn} from "../lib/utils"
 
 const inter = Inter({subsets: ["latin"]});
 
@@ -25,7 +25,7 @@ export const viewport: Viewport = {
 export default function RootLayout({children,}: Readonly<{ children: React.ReactNode; }>) {
     return (
         <html lang="en" suppressHydrationWarning>
-        <body className={cn("bg-white dark:bg-black", inter.className)}>
+        <body className={cn("bg-gray-100 dark:bg-black", inter.className)}>
         <ThemeProvider
             attribute="class"
             defaultTheme="dark"
