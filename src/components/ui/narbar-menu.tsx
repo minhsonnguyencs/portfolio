@@ -1,9 +1,8 @@
 "use client";
-import React, {useEffect} from "react";
+import React from "react";
 import {motion} from "motion/react";
 import Link from "next/link";
 import Image from "next/image";
-import {useRouter} from "next/navigation";
 
 const transition = {
     type: "spring",
@@ -25,11 +24,32 @@ export const MenuItem = ({
     item: string;
     children?: React.ReactNode;
 }) => {
+    const isOpen = active === item;
+
+    const toggle = () => setActive(isOpen ? "" : item);
+
+    const handleKeyDown = (e: React.KeyboardEvent) => {
+        if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggle();
+        }
+        if (e.key === "Escape") setActive("");
+    };
+
     return (
-        <div onMouseEnter={() => setActive(item)} className="relative ">
+        <div
+            onMouseEnter={() => setActive(item)}
+            className="relative"
+        >
             <motion.p
                 transition={{duration: 0.3}}
-                className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white"
+                className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 rounded-sm px-1"
+                role="button"
+                tabIndex={0}
+                aria-expanded={isOpen}
+                aria-haspopup="true"
+                onClick={toggle}
+                onKeyDown={handleKeyDown}
             >
                 {item}
             </motion.p>
@@ -39,15 +59,15 @@ export const MenuItem = ({
                     animate={{opacity: 1, scale: 1, y: 0}}
                     transition={transition}
                 >
-                    {active === item && (
+                    {isOpen && (
                         <div className="absolute top-[calc(100%_+_1.2rem)] left-1/2 transform -translate-x-1/2 pt-4">
                             <motion.div
                                 transition={transition}
-                                layoutId="active" // layoutId ensures smooth animation
+                                layoutId="active"
                                 className="bg-white dark:bg-black backdrop-blur-xs rounded-2xl overflow-hidden border border-black/[0.2] dark:border-white/[0.2] shadow-xl"
                             >
                                 <motion.div
-                                    layout // layout ensures smooth animation
+                                    layout
                                     className="w-max h-full p-4"
                                 >
                                     {children}
@@ -70,7 +90,9 @@ export const Menu = ({
 }) => {
     return (
         <nav
-            onMouseLeave={() => setActive(null)} // resets the state
+            role="navigation"
+            aria-label="Main navigation"
+            onMouseLeave={() => setActive(null)}
             className="relative shadow-input flex justify-center space-x-4 px-8 py-6"
         >
             {children}
@@ -114,7 +136,7 @@ export const HoveredLink = ({children, ...rest}: any) => {
     return (
         <Link
             {...rest}
-            className="text-neutral-700 dark:text-neutral-200 hover:text-black "
+            className="text-neutral-700 dark:text-neutral-200 hover:text-black focus-visible:underline"
         >
             {children}
         </Link>
@@ -122,29 +144,10 @@ export const HoveredLink = ({children, ...rest}: any) => {
 };
 
 export const AnchoredLink = ({children, ...rest}: any) => {
-    const router = useRouter();
-    const handleClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
-        event.preventDefault();
-        const targetId = event.currentTarget.getAttribute("href")?.substring(1);
-        if (targetId) {
-            // router.push(`/#${targetId}`, {scroll: true});
-            window.location.href = `/#${targetId}`;
-            // if (targetId === "basic-info") return window.location.href = `/#${targetId}`;
-
-
-            const targetElement = document.getElementById(targetId);
-            if (targetElement) {
-                //     if (targetId === "basic-info") return window.scrollTo(0, 0);
-                targetElement.scrollIntoView({behavior: "smooth"});
-                //     // window.history.pushState(null, "Title", "/");
-            }
-        }
-    }
     return (
         <Link
             {...rest}
-            className="text-neutral-700 dark:text-neutral-200 hover:text-black"
-            // onClick={handleClick}
+            className="text-neutral-700 dark:text-neutral-200 hover:text-black focus-visible:underline"
             scroll={true}
         >
             {children}

@@ -9,7 +9,12 @@ const nextConfig = {
         ],
     },
     experimental: {
-        forceSwcTransforms: true,
+        // forceSwcTransforms: true,
+        optimizePackageImports: [
+            "react-icons",
+            "@tabler/icons-react",
+            "lucide-react",
+        ],
     },
     reactStrictMode: false,
     // swcMinify: true,

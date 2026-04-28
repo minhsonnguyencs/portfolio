@@ -17,7 +17,7 @@ export default function CarouselSkills() {
         <div
             id="skills"
             className="mt-16 py-8 border-2 border-transparent shadow-2xl bg-white dark:bg-neutral-950 rounded-3xl">
-            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--primary)] after:rounded-[2px]">
+            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--brand-blue)] after:rounded-[2px]">
                 Technologies</h2>
             <div
                 className="h-[10rem] flex flex-col antialiased rounded-3xl items-center justify-center relative overflow-hidden"
@@ -97,9 +97,9 @@ const icons = [
         name: "Kubernetes",
         icon: <SiKubernetes name="kubernetes" color="#326CE5"/>
     },
-    // {
-    //     name: "Github",
-    //     icon: <AiOutlineGithub/>
-    // },
+    {
+        name: "Github",
+        icon: <AiOutlineGithub/>
+    },
 ];
 

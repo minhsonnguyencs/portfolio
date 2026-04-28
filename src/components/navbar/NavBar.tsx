@@ -38,7 +38,7 @@ function Navbar({className}: { className?: string }) {
                             <AnchoredLink href="/#playgrounds">Playgrounds</AnchoredLink>
                         </div>
                     </MenuItem>
-                    <MenuItem setActive={setActive} active={active} item="Services">
+                    <MenuItem setActive={setActive} active={active} item="Skills">
                         <div className="max-md:text-xs text-sm grid grid-cols-2 gap-10 p-4">
                             <ProductItem
                                 title="Web Development"

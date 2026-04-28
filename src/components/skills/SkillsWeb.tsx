@@ -14,7 +14,7 @@ const SkillsWeb = () => {
         <div
             id="skills"
             className="mt-16 py-8 border-2 border-transparent shadow-2xl bg-white dark:bg-neutral-800 rounded-3xl">
-            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--primary)] after:rounded-[2px]">
+            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--brand-blue)] after:rounded-[2px]">
                 Technologies</h2>
             <div className="flex flex-col items-center justify-between"></div>
             <IconContext.Provider

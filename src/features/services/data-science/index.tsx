@@ -52,7 +52,7 @@ export default function DataScience() {
                         className="mt-16 p-12 border-2 border-transparent shadow-2xl bg-white dark:bg-neutral-900 rounded-3xl"
                         id="services">
                         <div className="container">
-                            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--primary)] after:rounded-[2px]">My
+                            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--brand-blue)] after:rounded-[2px]">My
                                 Services</h2>
                             <div className="grid grid-cols-2 gap-[30px]">
                                 <div
@@ -194,7 +194,7 @@ export default function DataScience() {
                         className="mt-16 mx-48 p-8 border-2 border-transparent shadow-2xl bg-white dark:bg-neutral-900 rounded-3xl"
                         id="get-in-touch">
                         <div className="container">
-                            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--primary)] after:rounded-[2px]">
+                            <h2 className="text-center mb-[50px] text-[2.5rem] relative after:content-[''] after:absolute after:-bottom-[10px] after:left-2/4 after:-translate-x-1/2 after:w-[80px] after:h-[4px] after:bg-[var(--brand-blue)] after:rounded-[2px]">
                                 Get in touch
                             </h2>
                             <GetInTouchForm />

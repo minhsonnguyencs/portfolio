@@ -21,6 +21,7 @@ export default function Component() {
                 <Button
                     className="rounded-full h-[50px]"
                     variant="outline"
+                    aria-label="Switch to dark mode"
                     onClick={() => setTheme("dark")}
                 >
                     <SparklesCore
@@ -28,7 +29,7 @@ export default function Component() {
                         background="transparent"
                         minSize={0.6}
                         maxSize={1.4}
-                        particleDensity={100}
+                        particleDensity={40}
                         className="absolute w-[40px] h-[40px]"
                         particleColor="#E3B778"
                     />
@@ -36,19 +37,18 @@ export default function Component() {
                 </Button>
             }
             {theme === "dark" &&
-
                 <Button
                     className="rounded-full h-[50px]"
                     variant="outline"
-                    onClick={() => setTheme("light")
-                    }
+                    aria-label="Switch to light mode"
+                    onClick={() => setTheme("light")}
                 >
                     <SparklesCore
                         id="tsparticlesfullpage"
                         background="transparent"
                         minSize={0.6}
                         maxSize={1.4}
-                        particleDensity={100}
+                        particleDensity={40}
                         className="absolute w-[40px] h-[40px]"
                         particleColor="#FFFFFF"
                     />
