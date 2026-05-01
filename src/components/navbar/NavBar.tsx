@@ -5,6 +5,7 @@ import {HoveredLink, AnchoredLink, Menu, MenuItem, ProductItem} from "@/componen
 import {cn} from "@/lib/utils";
 import Image from "next/image";
 import ThemeSwitch from "@/components/switchs/ThemeSwitch";
+import {BiDownload} from "react-icons/bi";
 
 function Navbar({className}: { className?: string }) {
     const [active, setActive] = useState<string | null>(null);
@@ -39,7 +40,7 @@ function Navbar({className}: { className?: string }) {
                         </div>
                     </MenuItem>
                     <MenuItem setActive={setActive} active={active} item="Skills">
-                        <div className="max-md:text-xs text-sm grid grid-cols-2 gap-10 p-4">
+                        <div className="max-md:text-xs text-sm grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-10 p-2 sm:p-4">
                             <ProductItem
                                 title="Web Development"
                                 href="/services/web-development"
@@ -63,7 +64,15 @@ function Navbar({className}: { className?: string }) {
                     </MenuItem>
                 </Menu>
             </div>
-            <div className="px-4 py-3">
+            <div className="px-2 sm:px-4 py-2 sm:py-3 flex items-center gap-2 sm:gap-3">
+                <a
+                    href="/cv/Minh_Son_Nguyen_CV.pdf"
+                    download
+                    className="hidden sm:flex items-center gap-1.5 border border-slate-600 dark:border-slate-600 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-100 hover:border-slate-400 dark:hover:border-slate-400 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-150"
+                >
+                    <BiDownload className="w-3.5 h-3.5"/>
+                    CV
+                </a>
                 <ThemeSwitch/>
             </div>
         </div>

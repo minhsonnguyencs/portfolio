@@ -1,16 +1,16 @@
 import React from "react";
-import * as motion from "motion/react-client";
 import dynamic from "next/dynamic";
 
 import NavBar from "@/components/navbar";
 import BasicInfo from "@/features/my-portfolio/basic-info";
+import {ScrollReveal} from "@/components/ui/scroll-reveal";
 
 const Skeleton = ({ height }: { height: string }) => (
     <div className={`animate-pulse bg-muted rounded-3xl w-full ${height}`} />
 );
 
 const CarouselSkills = dynamic(
-    () => import("@/components/skills"),
+    () => import("./GeneralSkills"),
     { ssr: false, loading: () => <Skeleton height="h-64" /> }
 );
 
@@ -40,31 +40,19 @@ export default function MyPortfolio() {
         <div className="relative container">
             <NavBar/>
             <ScrollToTopBtn/>
-            <div className="mx-10">
+            <div className="mx-3 sm:mx-6 md:mx-10">
                 <BasicInfo/>
-                <motion.div
-                    initial={{opacity: 0, y: 0, transition: {duration: 0}}}
-                    whileInView={{opacity: 1, y: [50, 0], transition: {duration: 0.5, ease: "easeInOut"}}}
-                    className="relative w-full h-full"
-                >
+                <ScrollReveal className="relative w-full h-full">
                     <CarouselSkills/>
-                </motion.div>
+                </ScrollReveal>
                 <div className="my-8 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
-                <motion.div
-                    initial={{opacity: 0, y: 0, transition: {duration: 0}}}
-                    whileInView={{opacity: 1, y: [50, 0], transition: {duration: 0.5, ease: "easeInOut"}}}
-                    className="relative w-full h-full"
-                >
+                <ScrollReveal className="relative w-full h-full">
                     <TimeLine/>
-                </motion.div>
+                </ScrollReveal>
                 <div className="my-8 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
-                <motion.div
-                    initial={{opacity: 0, y: 0, transition: {duration: 0}}}
-                    whileInView={{opacity: 1, y: [50, 0], transition: {duration: 0.5, ease: "easeInOut"}}}
-                    className="relative w-full h-full"
-                >
+                <ScrollReveal className="relative w-full h-full">
                     <Playgrounds/>
-                </motion.div>
+                </ScrollReveal>
                 <FooterOne/>
             </div>
         </div>

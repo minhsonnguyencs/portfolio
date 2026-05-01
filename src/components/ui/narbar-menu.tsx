@@ -93,7 +93,7 @@ export const Menu = ({
             role="navigation"
             aria-label="Main navigation"
             onMouseLeave={() => setActive(null)}
-            className="relative shadow-input flex justify-center space-x-4 px-8 py-6"
+            className="relative shadow-input flex justify-center space-x-4 px-3 sm:px-8 py-3 sm:py-6"
         >
             {children}
         </nav>

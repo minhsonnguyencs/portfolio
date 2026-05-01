@@ -16,7 +16,8 @@ export default function ScrollToTopBtn() {
     };
     useEffect(() => {
         window.addEventListener("scroll", handleShowScrollButton);
-    });
+        return () => window.removeEventListener("scroll", handleShowScrollButton);
+    }, []);
     return (
         <>
             {showGoTop && (
@@ -27,9 +28,9 @@ export default function ScrollToTopBtn() {
                             behavior: "smooth",
                         });
                     }}
-                    className="fixed bottom-12 right-5 bg-slate-300 dark:bg-slate-600 p-3 rounded-full z-50"
+                    className="fixed bottom-6 right-4 sm:bottom-10 sm:right-6 md:bottom-12 md:right-8 bg-slate-300 dark:bg-slate-600 p-2 sm:p-2.5 md:p-3 rounded-full z-50"
                 >
-                    <FaChevronUp size="2rem"/>
+                    <FaChevronUp className="w-4 h-4 sm:w-5 sm:h-5 md:w-7 md:h-7"/>
                 </button>
             )}
         </>
