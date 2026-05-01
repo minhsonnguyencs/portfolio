@@ -43,3 +43,6 @@ next-env.d.ts
 CLAUDE.md
 docs/
 skills-lock.json
+
+.env.development
+.env.production

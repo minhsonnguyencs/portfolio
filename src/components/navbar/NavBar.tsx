@@ -66,8 +66,7 @@ function Navbar({className}: { className?: string }) {
             </div>
             <div className="px-2 sm:px-4 py-2 sm:py-3 flex items-center gap-2 sm:gap-3">
                 <a
-                    href="/cv/Minh_Son_Nguyen_CV.pdf"
-                    download
+                    href="/api/cv/download"
                     className="hidden sm:flex items-center gap-1.5 border border-slate-600 dark:border-slate-600 text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-100 hover:border-slate-400 dark:hover:border-slate-400 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all duration-150"
                 >
                     <BiDownload className="w-3.5 h-3.5"/>

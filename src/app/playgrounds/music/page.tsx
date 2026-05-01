@@ -1,3 +1,3 @@
-import Music from "@/features/playgrounds/music";
+import Music from "@/features/my-portfolio/playgrounds/music";
 
 export default Music;

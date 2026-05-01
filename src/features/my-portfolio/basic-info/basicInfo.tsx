@@ -46,7 +46,7 @@ const BasicInfo = () => {
                         <Image
                             src="/images/ITdev.png"
                             alt="Picture of the author"
-                            className="w-full h-full object-contain"
+                            className="w-full h-full object-contain rounded-full"
                             width={500}
                             height={500}
                             priority
@@ -58,13 +58,13 @@ const BasicInfo = () => {
                         <LampContainer className="flex-1">
                             <p className="text-[clamp(0.75rem,2.5cqw,1.0625rem)] leading-relaxed text-slate-500 dark:text-slate-300 mb-1">
                                 I&apos;m Son, a{" "}
-                                <span className="text-[#38bdf8] font-semibold">Full-Stack Developer</span> and{" "}
-                                <span className="text-[#f472b6] font-semibold">Data Scientist</span> currently
+                                <span className="text-[#f5ad8c] font-semibold">Full-Stack Developer</span> and{" "}
+                                <span className="text-[#f5ad8c] font-semibold">Data Scientist</span> currently
                                 pursuing a Master&apos;s in Data Science at{" "}
-                                <span className="text-[#38bdf8] font-semibold">Universität Trier</span>.
+                                <span className="text-[#8af089] font-semibold">Universität Trier</span>.
                                 I completed my Bachelor&apos;s in CS at Kazan National Research Technological University, Russia on a government
                                 scholarship. I used to work as a Full-Stack Developer at{" "}
-                                <span className="text-[#34d399] font-semibold">IMT Solutions</span>.
+                                <span className="text-[#8af089] font-semibold">IMT Solutions</span>.
                                 Let&apos;s build something amazing together.
                             </p>
                         </LampContainer>
@@ -86,8 +86,7 @@ const BasicInfo = () => {
                             <div className="h-px bg-slate-700 my-3"/>
 
                             <a
-                                href="/cv/Minh_Son_Nguyen_CV.pdf"
-                                download
+                                href="/api/cv/download"
                                 className="inline-flex items-center gap-2 bg-[#38bdf8] text-[#0f172a] px-4 py-2 rounded-lg text-[clamp(10px,2.2cqw,13px)] font-bold hover:bg-sky-300 transition-colors duration-150"
                             >
                                 <BiDownload className="w-4 h-4"/>

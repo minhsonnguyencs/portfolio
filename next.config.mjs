@@ -15,6 +15,7 @@ const nextConfig = {
             "@tabler/icons-react",
             "lucide-react",
         ],
+        serverComponentsExternalPackages: ["undici", "@vercel/blob"],
     },
     reactStrictMode: false,
     // swcMinify: true,

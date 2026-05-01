@@ -1,3 +1,3 @@
-import Photography from "@/features/playgrounds/photography";
+import Photography from "@/features/my-portfolio/playgrounds/photography";
 
 export default Photography;

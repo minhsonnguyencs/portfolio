@@ -1,5 +1,5 @@
 "use client";
-import React, { useRef } from "react";
+import React, { useRef, useState, useEffect } from "react";
 import { motion, useInView } from "motion/react";
 
 const variants = {
@@ -24,11 +24,17 @@ export function ScrollReveal({
 }) {
     const ref = useRef<HTMLDivElement>(null);
     const isInView = useInView(ref, { once: false, margin: "-8% 0px" });
+    const [fromBelow, setFromBelow] = useState(true);
 
-    // Read DOM position during render (client-only, strictMode disabled).
-    // When exiting view: top < 0 → element went above → animate from top next time.
-    // When below view:   top ≥ 0 → animate from bottom next time.
-    const fromBelow = !ref.current || ref.current.getBoundingClientRect().top >= 0;
+    useEffect(() => {
+        const el = ref.current;
+        if (!el) return;
+        try {
+            setFromBelow(el.getBoundingClientRect().top >= 0);
+        } catch {
+            // element detached from DOM between render and effect
+        }
+    }, [isInView]);
 
     return (
         <motion.div

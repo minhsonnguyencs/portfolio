@@ -14,8 +14,10 @@ import {
     SiNestjs,
     SiNumpy,
     SiPandas,
+    SiR,
     SiScikitlearn,
     SiTailwindcss,
+    SiTensorflow,
 } from "react-icons/si";
 import {VscAzureDevops} from "react-icons/vsc";
 import {DiNodejs} from "react-icons/di";
@@ -29,7 +31,7 @@ type CategoryColors = {
     glow: string;
 };
 
-function SkillBadge({ icon, name, colors }: {
+function SkillBadge({icon, name, colors}: {
     icon: React.ReactNode;
     name: string;
     colors: CategoryColors;
@@ -68,13 +70,13 @@ const categories = [
             glow: "rgba(56,189,248,0.45)",
         },
         skills: [
-            { name: "ReactJS",    icon: <RiReactjsFill color="#61DBFB"/> },
-            { name: "NextJS",     icon: <RiNextjsFill/> },
-            { name: "TypeScript", icon: <BiLogoTypescript color="#3178C6"/> },
-            { name: "JavaScript", icon: <RiJavascriptFill color="#F7DF1E"/> },
-            { name: "Tailwind",   icon: <SiTailwindcss color="#06B6D4"/> },
-            { name: "HTML5",      icon: <FaHtml5 color="#E34F26"/> },
-            { name: "CSS3",       icon: <FaCss3Alt color="#1572B6"/> },
+            {name: "ReactJS", icon: <RiReactjsFill color="#61DBFB"/>},
+            {name: "NextJS", icon: <RiNextjsFill/>},
+            {name: "TypeScript", icon: <BiLogoTypescript color="#3178C6"/>},
+            {name: "JavaScript", icon: <RiJavascriptFill color="#F7DF1E"/>},
+            {name: "Tailwind", icon: <SiTailwindcss color="#06B6D4"/>},
+            {name: "HTML5", icon: <FaHtml5 color="#E34F26"/>},
+            {name: "CSS3", icon: <FaCss3Alt color="#1572B6"/>},
         ],
     },
     {
@@ -88,12 +90,12 @@ const categories = [
             glow: "rgba(52,211,153,0.45)",
         },
         skills: [
-            { name: "NodeJS",     icon: <DiNodejs color="#339933"/> },
-            { name: "PostgreSQL", icon: <BiLogoPostgresql color="#4169E1"/> },
-            { name: "MongoDB",    icon: <SiMongodb color="#47A248"/> },
-            { name: "GraphQL",    icon: <SiGraphql color="#E535AB"/> },
-            { name: "MySQL",      icon: <SiMysql color="#4479A1"/> },
-            { name: "NestJS",     icon: <SiNestjs color="#E0234E"/> },
+            {name: "NodeJS", icon: <DiNodejs color="#339933"/>},
+            {name: "PostgreSQL", icon: <BiLogoPostgresql color="#4169E1"/>},
+            {name: "MongoDB", icon: <SiMongodb color="#47A248"/>},
+            {name: "GraphQL", icon: <SiGraphql color="#E535AB"/>},
+            {name: "MySQL", icon: <SiMysql color="#4479A1"/>},
+            {name: "NestJS", icon: <SiNestjs color="#E0234E"/>},
         ],
     },
     {
@@ -107,13 +109,15 @@ const categories = [
             glow: "rgba(244,114,182,0.45)",
         },
         skills: [
-            { name: "Python",      icon: <FaPython color="#3776AB"/> },
-            { name: "Pandas",      icon: <SiPandas color="#4DABCF"/> },
-            { name: "NumPy",       icon: <SiNumpy color="#4DABCF"/> },
-            { name: "Scikit-learn",icon: <SiScikitlearn color="#F7931E"/> },
+            {name: "Python", icon: <FaPython color="#3776AB"/>},
+            {name: "R", icon: <SiR color="#276DC3"/>},
+            {name: "Pandas", icon: <SiPandas color="#4DABCF"/>},
+            {name: "NumPy", icon: <SiNumpy color="#4DABCF"/>},
+            {name: "Scikit-learn", icon: <SiScikitlearn color="#F7931E"/>},
+            {name: "TensorFlow", icon: <SiTensorflow color="#FF6F00"/>},
         ],
     },
-    {
+    { 
         label: "DevOps",
         headerIcon: <SiDocker/>,
         colors: {
@@ -124,11 +128,11 @@ const categories = [
             glow: "rgba(251,146,60,0.45)",
         },
         skills: [
-            { name: "AWS",         icon: <SiAmazon color="#FF9900"/> },
-            { name: "Docker",      icon: <SiDocker color="#2496ED"/> },
-            { name: "Kubernetes",  icon: <SiKubernetes color="#326CE5"/> },
-            { name: "Git",         icon: <AiOutlineGithub/> },
-            { name: "Azure DevOps",icon: <VscAzureDevops color="#0078D4"/> },
+            {name: "AWS", icon: <SiAmazon color="#FF9900"/>},
+            {name: "Docker", icon: <SiDocker color="#2496ED"/>},
+            {name: "Kubernetes", icon: <SiKubernetes color="#326CE5"/>},
+            {name: "Git", icon: <AiOutlineGithub/>},
+            {name: "Azure DevOps", icon: <VscAzureDevops color="#0078D4"/>},
         ],
     },
 ];
@@ -149,7 +153,7 @@ export default function GeneralSkills() {
                         {/* Category header */}
                         <div
                             className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest mb-3"
-                            style={{ color: cat.colors.headerColor }}
+                            style={{color: cat.colors.headerColor}}
                         >
                             <span className="text-sm flex items-center">{cat.headerIcon}</span>
                             {cat.label}
