@@ -1,5 +1,5 @@
-import { list } from '@vercel/blob';
-import { NextResponse } from 'next/server';
+import {list} from '@vercel/blob';
+import {NextResponse} from 'next/server';
 
 export async function GET() {
     const { blobs } = await list({ prefix: 'cv/resume' });

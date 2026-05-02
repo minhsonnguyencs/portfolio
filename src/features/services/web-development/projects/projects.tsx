@@ -1,9 +1,8 @@
-"use client";
-
 import React from "react";
-import {FaGithub} from "react-icons/fa";
-import {BiLinkExternal} from "react-icons/bi";
-import data, {Project} from "./data";
+import { FaGithub } from "react-icons/fa";
+import { BiLinkExternal } from "react-icons/bi";
+import { getProjectsData } from "@/lib/projectsData";
+import type { Project } from "@/types/projects";
 
 function ProjectCard({ title, description, tech, github, live }: Project) {
     const isLiveAvailable = live !== "#";
@@ -66,7 +65,9 @@ function ProjectCard({ title, description, tech, github, live }: Project) {
     );
 }
 
-export default function Projects() {
+export default async function Projects() {
+    const projects = await getProjectsData();
+
     return (
         <div
             id="projects"
@@ -76,7 +77,7 @@ export default function Projects() {
                 Projects
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5 px-4 sm:px-8 md:px-10 pb-4">
-                {data.map((project) => (
+                {projects.map((project) => (
                     <ProjectCard key={project.id} {...project} />
                 ))}
             </div>

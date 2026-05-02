@@ -1,0 +1,436 @@
+{
+  "generalSkills": [
+    {
+      "label": "Frontend",
+      "headerIcon": "RiReactjsFill",
+      "colors": {
+        "headerColor": "#38bdf8",
+        "bg": "#1e3a5f",
+        "border": "#1d4ed8",
+        "textColor": "#38bdf8",
+        "glow": "rgba(56,189,248,0.45)"
+      },
+      "skills": [
+        {
+          "name": "ReactJS",
+          "icon": "RiReactjsFill",
+          "iconColor": "#61DBFB"
+        },
+        {
+          "name": "NextJS",
+          "icon": "RiNextjsFill"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "BiLogoTypescript",
+          "iconColor": "#3178C6"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "RiJavascriptFill",
+          "iconColor": "#F7DF1E"
+        },
+        {
+          "name": "Tailwind",
+          "icon": "SiTailwindcss",
+          "iconColor": "#06B6D4"
+        },
+        {
+          "name": "HTML5",
+          "icon": "FaHtml5",
+          "iconColor": "#E34F26"
+        },
+        {
+          "name": "CSS3",
+          "icon": "FaCss3Alt",
+          "iconColor": "#1572B6"
+        }
+      ]
+    },
+    {
+      "label": "Backend",
+      "headerIcon": "DiNodejs",
+      "colors": {
+        "headerColor": "#34d399",
+        "bg": "#064e3b",
+        "border": "#059669",
+        "textColor": "#34d399",
+        "glow": "rgba(52,211,153,0.45)"
+      },
+      "skills": [
+        {
+          "name": "NodeJS",
+          "icon": "DiNodejs",
+          "iconColor": "#339933"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "BiLogoPostgresql",
+          "iconColor": "#4169E1"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "SiMongodb",
+          "iconColor": "#47A248"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "SiGraphql",
+          "iconColor": "#E535AB"
+        },
+        {
+          "name": "MySQL",
+          "icon": "SiMysql",
+          "iconColor": "#4479A1"
+        },
+        {
+          "name": "NestJS",
+          "icon": "SiNestjs",
+          "iconColor": "#E0234E"
+        }
+      ]
+    },
+    {
+      "label": "Data Science",
+      "headerIcon": "FaPython",
+      "colors": {
+        "headerColor": "#f472b6",
+        "bg": "#4c1d4b",
+        "border": "#9d174d",
+        "textColor": "#f472b6",
+        "glow": "rgba(244,114,182,0.45)"
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "icon": "FaPython",
+          "iconColor": "#3776AB"
+        },
+        {
+          "name": "R",
+          "icon": "SiR",
+          "iconColor": "#276DC3"
+        },
+        {
+          "name": "Pandas",
+          "icon": "SiPandas",
+          "iconColor": "#4DABCF"
+        },
+        {
+          "name": "NumPy",
+          "icon": "SiNumpy",
+          "iconColor": "#4DABCF"
+        },
+        {
+          "name": "Scikit-learn",
+          "icon": "SiScikitlearn",
+          "iconColor": "#F7931E"
+        },
+        {
+          "name": "TensorFlow",
+          "icon": "SiTensorflow",
+          "iconColor": "#FF6F00"
+        }
+      ]
+    },
+    {
+      "label": "DevOps",
+      "headerIcon": "SiDocker",
+      "colors": {
+        "headerColor": "#fb923c",
+        "bg": "#431407",
+        "border": "#c2410c",
+        "textColor": "#fb923c",
+        "glow": "rgba(251,146,60,0.45)"
+      },
+      "skills": [
+        {
+          "name": "AWS",
+          "icon": "SiAmazon",
+          "iconColor": "#FF9900"
+        },
+        {
+          "name": "Docker",
+          "icon": "SiDocker",
+          "iconColor": "#2496ED"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "SiKubernetes",
+          "iconColor": "#326CE5"
+        },
+        {
+          "name": "Git",
+          "icon": "AiOutlineGithub"
+        },
+        {
+          "name": "Azure DevOps",
+          "icon": "VscAzureDevops",
+          "iconColor": "#0078D4"
+        },
+        {
+          "name": "Svelte",
+          "icon": "SiSvelte",
+          "iconColor": "#0078D4"
+        }
+      ]
+    }
+  ],
+  "skillsWeb": [
+    {
+      "label": "Frontend",
+      "headerIcon": "RiReactjsFill",
+      "colors": {
+        "headerColor": "#38bdf8",
+        "bg": "#1e3a5f",
+        "border": "#1d4ed8",
+        "textColor": "#38bdf8",
+        "glow": "rgba(56,189,248,0.45)"
+      },
+      "skills": [
+        {
+          "name": "ReactJS",
+          "icon": "RiReactjsFill",
+          "iconColor": "#61DBFB"
+        },
+        {
+          "name": "NextJS",
+          "icon": "RiNextjsFill"
+        },
+        {
+          "name": "TypeScript",
+          "icon": "BiLogoTypescript",
+          "iconColor": "#3178C6"
+        },
+        {
+          "name": "JavaScript",
+          "icon": "RiJavascriptFill",
+          "iconColor": "#F7DF1E"
+        },
+        {
+          "name": "Tailwind",
+          "icon": "SiTailwindcss",
+          "iconColor": "#06B6D4"
+        },
+        {
+          "name": "HTML5",
+          "icon": "FaHtml5",
+          "iconColor": "#E34F26"
+        },
+        {
+          "name": "CSS3",
+          "icon": "FaCss3Alt",
+          "iconColor": "#1572B6"
+        }
+      ]
+    },
+    {
+      "label": "Backend",
+      "headerIcon": "DiNodejs",
+      "colors": {
+        "headerColor": "#34d399",
+        "bg": "#064e3b",
+        "border": "#059669",
+        "textColor": "#34d399",
+        "glow": "rgba(52,211,153,0.45)"
+      },
+      "skills": [
+        {
+          "name": "NodeJS",
+          "icon": "DiNodejs",
+          "iconColor": "#339933"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "BiLogoPostgresql",
+          "iconColor": "#4169E1"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "SiMongodb",
+          "iconColor": "#47A248"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "SiGraphql",
+          "iconColor": "#E535AB"
+        },
+        {
+          "name": "MySQL",
+          "icon": "SiMysql",
+          "iconColor": "#4479A1"
+        },
+        {
+          "name": "NestJS",
+          "icon": "SiNestjs",
+          "iconColor": "#E0234E"
+        }
+      ]
+    },
+    {
+      "label": "DevOps",
+      "headerIcon": "SiDocker",
+      "colors": {
+        "headerColor": "#fb923c",
+        "bg": "#431407",
+        "border": "#c2410c",
+        "textColor": "#fb923c",
+        "glow": "rgba(251,146,60,0.45)"
+      },
+      "skills": [
+        {
+          "name": "AWS",
+          "icon": "SiAmazon",
+          "iconColor": "#FF9900"
+        },
+        {
+          "name": "Docker",
+          "icon": "SiDocker",
+          "iconColor": "#2496ED"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "SiKubernetes",
+          "iconColor": "#326CE5"
+        },
+        {
+          "name": "Git",
+          "icon": "AiOutlineGithub"
+        },
+        {
+          "name": "Azure DevOps",
+          "icon": "VscAzureDevops",
+          "iconColor": "#0078D4"
+        }
+      ]
+    }
+  ],
+  "skillsData": [
+    {
+      "label": "Languages",
+      "headerIcon": "FaPython",
+      "colors": {
+        "headerColor": "#a78bfa",
+        "bg": "#2e1065",
+        "border": "#7c3aed",
+        "textColor": "#a78bfa",
+        "glow": "rgba(167,139,250,0.45)"
+      },
+      "skills": [
+        {
+          "name": "Python",
+          "icon": "FaPython",
+          "iconColor": "#4B8BBE"
+        },
+        {
+          "name": "R",
+          "icon": "SiR",
+          "iconColor": "#276DC3"
+        }
+      ]
+    },
+    {
+      "label": "Data Analysis & ML",
+      "headerIcon": "SiScikitlearn",
+      "colors": {
+        "headerColor": "#f472b6",
+        "bg": "#4c1d4b",
+        "border": "#9d174d",
+        "textColor": "#f472b6",
+        "glow": "rgba(244,114,182,0.45)"
+      },
+      "skills": [
+        {
+          "name": "Pandas",
+          "icon": "SiPandas",
+          "iconColor": "#2C8DF0"
+        },
+        {
+          "name": "NumPy",
+          "icon": "SiNumpy",
+          "iconColor": "#4DABCF"
+        },
+        {
+          "name": "Scikit-learn",
+          "icon": "SiScikitlearn",
+          "iconColor": "#F7931E"
+        },
+        {
+          "name": "TensorFlow",
+          "icon": "SiTensorflow",
+          "iconColor": "#FF6F00"
+        }
+      ]
+    },
+    {
+      "label": "Databases",
+      "headerIcon": "BiLogoPostgresql",
+      "colors": {
+        "headerColor": "#34d399",
+        "bg": "#064e3b",
+        "border": "#059669",
+        "textColor": "#34d399",
+        "glow": "rgba(52,211,153,0.45)"
+      },
+      "skills": [
+        {
+          "name": "SQL",
+          "icon": "SiMysql",
+          "iconColor": "#4479A1"
+        },
+        {
+          "name": "PostgreSQL",
+          "icon": "BiLogoPostgresql",
+          "iconColor": "#336791"
+        },
+        {
+          "name": "MongoDB",
+          "icon": "SiMongodb",
+          "iconColor": "#47A248"
+        },
+        {
+          "name": "GraphQL",
+          "icon": "SiGraphql",
+          "iconColor": "#E535AB"
+        },
+        {
+          "name": "Supabase",
+          "icon": "RiSupabaseFill",
+          "iconColor": "#34B27B"
+        }
+      ]
+    },
+    {
+      "label": "Cloud & MLOps",
+      "headerIcon": "SiDocker",
+      "colors": {
+        "headerColor": "#fb923c",
+        "bg": "#431407",
+        "border": "#c2410c",
+        "textColor": "#fb923c",
+        "glow": "rgba(251,146,60,0.45)"
+      },
+      "skills": [
+        {
+          "name": "AWS",
+          "icon": "SiAmazon",
+          "iconColor": "#FF9900"
+        },
+        {
+          "name": "Docker",
+          "icon": "SiDocker",
+          "iconColor": "#2496ED"
+        },
+        {
+          "name": "Kubernetes",
+          "icon": "SiKubernetes",
+          "iconColor": "#326CE5"
+        },
+        {
+          "name": "Git",
+          "icon": "AiOutlineGithub"
+        }
+      ]
+    }
+  ]
+}
