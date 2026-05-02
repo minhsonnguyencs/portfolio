@@ -1,6 +1,6 @@
 'use server';
 
-import { put, list } from '@vercel/blob';
+import {list, put} from '@vercel/blob';
 
 const CV_PATH = 'cv/resume.pdf';
 

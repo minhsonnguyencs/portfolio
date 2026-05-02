@@ -2,7 +2,7 @@
 
 import React, {useCallback, useEffect, useRef, useState, useTransition} from 'react';
 import Image from 'next/image';
-import {AlertCircle, CheckCircle, Download, FileText, Loader2, LogOut, Upload} from 'lucide-react';
+import {AlertCircle, CheckCircle, Code2, Download, FileText, FolderOpen, Loader2, LogOut, Upload} from 'lucide-react';
 import {dashboardLogout} from '@/actions/auth/dashboardAuth';
 import {getCurrentCV, uploadCV} from '@/actions/cv/cvActions';
 import Link from "next/link";
@@ -219,6 +219,66 @@ export default function Dashboard() {
                 <p className="text-center text-xs text-neutral-400">
                     Visitors download your CV via <code className="font-mono bg-neutral-200 dark:bg-neutral-800 px-1 py-0.5 rounded">/api/cv/download</code>
                 </p>
+
+                {/* Web Dev Projects Management */}
+                <div className="p-6 bg-white dark:bg-neutral-900 rounded-3xl shadow-2xl border border-neutral-100 dark:border-neutral-800">
+                    <div className="flex items-center justify-between">
+                        <div>
+                            <h2 className="text-sm font-semibold text-neutral-600 dark:text-neutral-400 uppercase tracking-widest mb-1">
+                                Web Dev Projects
+                            </h2>
+                            <p className="text-xs text-neutral-400">
+                                Create, edit, and delete project cards shown on the Web Development page.
+                            </p>
+                        </div>
+                        <Link
+                            href="/dashboard/projects"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-blue)] hover:text-blue-700 border border-[var(--brand-blue)]/40 hover:border-[var(--brand-blue)] px-3 py-1.5 rounded-lg transition-all duration-150 flex-shrink-0 ml-4"
+                        >
+                            <FolderOpen className="w-3.5 h-3.5" /> Edit Projects
+                        </Link>
+                    </div>
+                </div>
+
+                {/* Data Science Projects Management */}
+                <div className="p-6 bg-white dark:bg-neutral-900 rounded-3xl shadow-2xl border border-neutral-100 dark:border-neutral-800">
+                    <div className="flex items-center justify-between">
+                        <div>
+                            <h2 className="text-sm font-semibold text-neutral-600 dark:text-neutral-400 uppercase tracking-widest mb-1">
+                                Data Science Projects
+                            </h2>
+                            <p className="text-xs text-neutral-400">
+                                Create, edit, and delete project cards shown on the Data Science page.
+                            </p>
+                        </div>
+                        <Link
+                            href="/dashboard/data-science-projects"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-blue)] hover:text-blue-700 border border-[var(--brand-blue)]/40 hover:border-[var(--brand-blue)] px-3 py-1.5 rounded-lg transition-all duration-150 flex-shrink-0 ml-4"
+                        >
+                            <FolderOpen className="w-3.5 h-3.5" /> Edit Projects
+                        </Link>
+                    </div>
+                </div>
+
+                {/* Skills Management */}
+                <div className="p-6 bg-white dark:bg-neutral-900 rounded-3xl shadow-2xl border border-neutral-100 dark:border-neutral-800">
+                    <div className="flex items-center justify-between">
+                        <div>
+                            <h2 className="text-sm font-semibold text-neutral-600 dark:text-neutral-400 uppercase tracking-widest mb-1">
+                                Skills
+                            </h2>
+                            <p className="text-xs text-neutral-400">
+                                Edit technology badges shown on General Skills, Web Development, and Data Science pages.
+                            </p>
+                        </div>
+                        <Link
+                            href="/dashboard/skills"
+                            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--brand-blue)] hover:text-blue-700 border border-[var(--brand-blue)]/40 hover:border-[var(--brand-blue)] px-3 py-1.5 rounded-lg transition-all duration-150 flex-shrink-0 ml-4"
+                        >
+                            <Code2 className="w-3.5 h-3.5" /> Edit Skills
+                        </Link>
+                    </div>
+                </div>
             </div>
         </div>
     );

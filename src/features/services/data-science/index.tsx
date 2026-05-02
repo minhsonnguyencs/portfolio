@@ -1,10 +1,15 @@
-import React from "react";
+import React, { Suspense } from "react";
 import Navbar from "@/components/navbar";
 import FooterOne from "@/components/footer";
 import SkillsData from "./SkillsData";
 import Introduction from "./Introduction";
 import GetInTouchForm from "@/components/forms/GetInTouchForm";
 import {ScrollReveal} from "@/components/ui/scroll-reveal";
+import DataScienceProjects from "./DataScienceProjects";
+
+const Skeleton = ({height}: { height: string }) => (
+    <div className={`animate-pulse bg-muted rounded-3xl w-full ${height}`}/>
+);
 
 export default function DataScience() {
     return (
@@ -20,6 +25,13 @@ export default function DataScience() {
                 <div className="my-10 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
                 <ScrollReveal className="relative w-full h-full">
                     <SkillsData/>
+                </ScrollReveal>
+
+                <div className="my-10 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
+                <ScrollReveal className="relative w-full h-full">
+                    <Suspense fallback={<Skeleton height="h-96"/>}>
+                        <DataScienceProjects/>
+                    </Suspense>
                 </ScrollReveal>
 
                 <div className="my-10 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>

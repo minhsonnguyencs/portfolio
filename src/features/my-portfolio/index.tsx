@@ -1,17 +1,13 @@
-import React from "react";
+import React, { Suspense } from "react";
 import dynamic from "next/dynamic";
 
 import NavBar from "@/components/navbar";
 import BasicInfo from "@/features/my-portfolio/basic-info";
 import {ScrollReveal} from "@/components/ui/scroll-reveal";
+import GeneralSkills from "./GeneralSkills";
 
 const Skeleton = ({ height }: { height: string }) => (
     <div className={`animate-pulse bg-muted rounded-3xl w-full ${height}`} />
-);
-
-const CarouselSkills = dynamic(
-    () => import("./GeneralSkills"),
-    { ssr: false, loading: () => <Skeleton height="h-64" /> }
 );
 
 const TimeLine = dynamic(
@@ -43,7 +39,9 @@ export default function MyPortfolio() {
             <div className="mx-3 sm:mx-6 md:mx-10">
                 <BasicInfo/>
                 <ScrollReveal className="relative w-full h-full">
-                    <CarouselSkills/>
+                    <Suspense fallback={<Skeleton height="h-64" />}>
+                        <GeneralSkills/>
+                    </Suspense>
                 </ScrollReveal>
                 <div className="my-8 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
                 <ScrollReveal className="relative w-full h-full">

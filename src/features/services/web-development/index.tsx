@@ -1,19 +1,14 @@
-import React from "react";
+import React, { Suspense } from "react";
 import Navbar from "@/components/navbar";
 import FooterOne from "@/components/footer";
 import SkillsWeb from "./SkillsWeb";
 import Introduction from "./Introduction";
 import GetInTouchForm from "@/components/forms/GetInTouchForm";
-import dynamic from "next/dynamic";
 import {ScrollReveal} from "@/components/ui/scroll-reveal";
+import Projects from "@/features/services/web-development/projects";
 
 const Skeleton = ({height}: { height: string }) => (
     <div className={`animate-pulse bg-muted rounded-3xl w-full ${height}`}/>
-);
-
-const Projects = dynamic(
-    () => import("@/features/services/web-development/projects"),
-    {ssr: false, loading: () => <Skeleton height="h-96"/>}
 );
 
 
@@ -35,7 +30,9 @@ export default function WebDevelopment() {
 
                 <div className="my-10 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>
                 <ScrollReveal className="relative w-full h-full">
-                    <Projects/>
+                    <Suspense fallback={<Skeleton height="h-96"/>}>
+                        <Projects/>
+                    </Suspense>
                 </ScrollReveal>
 
                 <div className="my-10 h-px bg-gradient-to-r from-transparent via-neutral-300 dark:via-neutral-700 to-transparent"/>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Sentiment Analysis Dashboard",
+    "description": "NLP pipeline that classifies social media posts and reviews using fine-tuned BERT. Interactive dashboard for real-time trend monitoring, topic clustering, and sentiment score visualization.",
+    "tech": ["Python", "PyTorch", "HuggingFace", "Pandas", "Streamlit"],
+    "github": "https://github.com/sonminhnguyen",
+    "live": "#"
+  },
+  {
+    "id": 2,
+    "title": "Customer Churn Prediction",
+    "description": "Binary classification model predicting customer churn for a telecom dataset. Covers full ML pipeline: EDA, feature engineering, SMOTE oversampling, XGBoost + LightGBM ensemble, SHAP explainability.",
+    "tech": ["Python", "Scikit-learn", "XGBoost", "Pandas", "SHAP"],
+    "github": "https://github.com/sonminhnguyen",
+    "live": "#"
+  },
+  {
+    "id": 3,
+    "title": "Stock Analysis App",
+    "description": "Web application for finding and analyzing stock market data with interactive visualizations, trend detection, and portfolio tracking.",
+    "tech": ["Python", "Pandas", "Matplotlib", "NodeJS"],
+    "github": "https://github.com/sonminhnguyen",
+    "live": "https://nminhson.up.railway.app/apps/stockApp"
+  }
+]
