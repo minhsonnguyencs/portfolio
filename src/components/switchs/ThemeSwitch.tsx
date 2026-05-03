@@ -1,5 +1,5 @@
 "use client";
-import {useState, useEffect} from "react";
+import {useEffect, useState} from "react";
 import {useTheme} from "next-themes";
 import {MoonIcon, SunIcon} from "lucide-react";
 
@@ -15,46 +15,30 @@ export default function Component() {
     }, []);
     if (!mounted) return null;
 
+    const isDark = theme === "dark";
+
     return (
-        <div className="relative items-center justify-center align-center ">
-            {theme === "light" &&
-                <Button
-                    className="rounded-full h-[50px]"
-                    variant="outline"
-                    aria-label="Switch to dark mode"
-                    onClick={() => setTheme("dark")}
-                >
-                    <SparklesCore
-                        id="tsparticlesfullpage"
-                        background="transparent"
-                        minSize={0.6}
-                        maxSize={1.4}
-                        particleDensity={40}
-                        className="absolute w-[40px] h-[40px]"
-                        particleColor="#E3B778"
-                    />
-                    <SunIcon color="orange" aria-hidden="true"/>
-                </Button>
-            }
-            {theme === "dark" &&
-                <Button
-                    className="rounded-full h-[50px]"
-                    variant="outline"
-                    aria-label="Switch to light mode"
-                    onClick={() => setTheme("light")}
-                >
-                    <SparklesCore
-                        id="tsparticlesfullpage"
-                        background="transparent"
-                        minSize={0.6}
-                        maxSize={1.4}
-                        particleDensity={40}
-                        className="absolute w-[40px] h-[40px]"
-                        particleColor="#FFFFFF"
-                    />
-                    <MoonIcon aria-hidden="true"/>
-                </Button>
-            }
+        <div className="relative items-center justify-center align-center">
+            <Button
+                className="rounded-full h-[50px]"
+                variant="outline"
+                aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
+                onClick={() => setTheme(isDark ? "light" : "dark")}
+            >
+                <SparklesCore
+                    key={isDark ? "dark" : "light"}
+                    background="transparent"
+                    minSize={0.6}
+                    maxSize={1.4}
+                    particleDensity={300}
+                    className="absolute w-[40px] h-[40px]"
+                    particleColor={isDark ? "#FFFFFF" : "#E3B778"}
+                />
+                {isDark
+                    ? <MoonIcon aria-hidden="true"/>
+                    : <SunIcon color="orange" aria-hidden="true"/>
+                }
+            </Button>
         </div>
-    )
+    );
 }
