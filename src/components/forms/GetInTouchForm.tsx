@@ -108,9 +108,9 @@ export default function GetInTouchForm() {
                             <div className={`w-10 h-10 rounded-full flex items-center justify-center flex-shrink-0 ${color}`}>
                                 {icon}
                             </div>
-                            <div>
+                            <div className="min-w-0">
                                 <div className="text-xs text-neutral-400 mb-0.5">{label}</div>
-                                <div className="text-sm font-medium text-neutral-700 dark:text-neutral-200">{value}</div>
+                                <div className="text-sm font-medium text-neutral-700 dark:text-neutral-200 break-all">{value}</div>
                             </div>
                         </div>
                     ))}

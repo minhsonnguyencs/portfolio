@@ -60,7 +60,7 @@ export const MenuItem = ({
                     transition={transition}
                 >
                     {isOpen && (
-                        <div className="absolute top-[calc(100%_+_1.2rem)] left-1/2 transform -translate-x-1/2 pt-4">
+                        <div className="absolute top-[calc(100%_+_1.2rem)] left-0 pt-4 max-w-[90vw]">
                             <motion.div
                                 transition={transition}
                                 layoutId="active"
