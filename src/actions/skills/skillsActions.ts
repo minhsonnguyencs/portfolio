@@ -37,7 +37,7 @@ export async function saveSkillsData(
       await writeFile(LOCAL_JSON, json, "utf-8");
     } else {
       await put(BLOB_PATH, json, {
-        access: "public",
+        access: "private",
         addRandomSuffix: false,
         allowOverwrite: true,
         contentType: "application/json",
