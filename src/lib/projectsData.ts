@@ -15,7 +15,11 @@ async function fetchFromBlob(blobPath: string, prefix: string): Promise<Project[
     const { blobs } = await list({ prefix });
     const blob = blobs.find((b) => b.pathname === blobPath);
     if (blob) {
-      const res = await fetch(blob.url, { next: { revalidate: 3600 } });
+      const headers: Record<string, string> = {};
+      if (process.env.BLOB_READ_WRITE_TOKEN) {
+        headers["Authorization"] = `Bearer ${process.env.BLOB_READ_WRITE_TOKEN}`;
+      }
+      const res = await fetch(blob.url, { headers, next: { revalidate: 3600 } });
       if (res.ok) return res.json() as Promise<Project[]>;
     }
   } catch {

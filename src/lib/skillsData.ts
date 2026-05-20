@@ -13,7 +13,11 @@ export async function getSkillsData(): Promise<AllSkillsData> {
     const { blobs } = await list({ prefix: "skills/" });
     const blob = blobs.find((b) => b.pathname === BLOB_PATH);
     if (blob) {
-      const res = await fetch(blob.url, { next: { revalidate: 3600 } });
+      const headers: Record<string, string> = {};
+      if (process.env.BLOB_READ_WRITE_TOKEN) {
+        headers["Authorization"] = `Bearer ${process.env.BLOB_READ_WRITE_TOKEN}`;
+      }
+      const res = await fetch(blob.url, { headers, next: { revalidate: 3600 } });
       if (res.ok) return res.json() as Promise<AllSkillsData>;
     }
   } catch {

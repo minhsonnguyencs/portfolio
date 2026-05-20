@@ -37,7 +37,7 @@ async function persist(
       await writeFile(localPath, json, "utf-8");
     } else {
       await put(blobPath, json, {
-        access: "public",
+        access: "private",
         addRandomSuffix: false,
         allowOverwrite: true,
         contentType: "application/json",
